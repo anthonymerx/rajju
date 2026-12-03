@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Take the cord at the grip and pull it: on the field plan the grip is dragged along the taut-cord path (mouse, pen,
+  touch or arrow keys), the source's marks at 12 and 15 catch it, and the proposed peg follows. The grip slider
+  stays as the precise control and moves with it. Built on the shared workshop kit, vendored in `src/kit/`.
+
+## Unreleased
+
 - Verify source images before display, reject obsolete source reads, and expose
   retry/cancel actions for verified portable readings.
 - Verify saved bytes, repair missing/corrupt files, propagate status between

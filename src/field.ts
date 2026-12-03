@@ -1,3 +1,5 @@
+import "./kit/tokens.css";
+import "./kit/kit.css";
 import { download } from "./assets";
 import {
   CORD_ERROR_KEY,
@@ -19,6 +21,7 @@ import {
   type FieldState,
   fieldGround,
   fieldModel,
+  fieldRecipe,
   METHOD_NAMES,
   METHODS,
   type Method,
@@ -28,9 +31,11 @@ import {
   sourcePeg,
 } from "./core/field";
 import { FIELD_LIMITS, FIELD_READINGS, FIELD_SOURCE_NOTES } from "./field-content";
-import { cordRuler, fieldDrawing } from "./field-drawing";
+import { cordRuler, fieldDrawing, planPoint } from "./field-drawing";
 import { fieldCsvDownload, fieldStudyDownload, fieldTemplateDownload } from "./field-files";
 import { escapeHtml, number, signed } from "./format";
+import { type Draggable, draggable } from "./kit/drag";
+import { pathTrack } from "./kit/track";
 import { offlineStatus } from "./offline";
 import "./style.css";
 import "./field.css";
@@ -97,6 +102,42 @@ function zoomPlan(value: string): void {
   const drawing = el("field-plan").querySelector<SVGSVGElement>("svg");
   if (drawing) drawing.style.width = `${value}%`;
 }
+// Take the cord at the grip and pull it: the knob follows the taut-cord path the model draws,
+// and the source's marks catch it. The grip slider stays as the precise control.
+let gripKnob: Draggable | null = null;
+let gripFor = "";
+function mountGrip(): void {
+  const key = `${state.method}/${state.corner}`;
+  if (gripKnob && key === gripFor) {
+    gripKnob.set(state.grip);
+    return;
+  }
+  gripKnob?.destroy();
+  gripFor = key;
+  const recipe = fieldRecipe(state.method, state.corner);
+  const marks = [recipe.sourceGrip * 100, ...(state.method === "one" ? [1200, 1500] : [])].filter(
+    (g) => g >= recipe.minGrip && g <= recipe.maxGrip,
+  );
+  const board = document.querySelector<HTMLElement>(".field-board");
+  if (!board) return;
+  gripKnob = draggable(board, {
+    track: pathTrack(
+      (g) => planPoint(fieldModel({ ...state, grip: Math.round(g) }, state.corner).gripPoint),
+      recipe.minGrip,
+      recipe.maxGrip,
+      10,
+    ),
+    value: state.grip,
+    label: "Cord grip",
+    space: () => el("field-plan").querySelector("svg"),
+    clip: () => el("field-plan"),
+    snaps: marks,
+    detent: 30,
+    valueText: (g) => `held at ${number(g / 100, 2)} units`,
+    onInput: (g) => change({ grip: Math.round(g) }, false),
+  });
+}
+
 function render(): void {
   const m = fieldModel(state, state.corner);
   const ground = fieldGround(state.placed);
@@ -162,6 +203,7 @@ function render(): void {
   el("error-table").innerHTML = cordErrorsTable(errorModels);
   el("error-summary").textContent = cordErrorVerdict(errorModels);
   sourceView();
+  mountGrip();
 }
 function change(patch: Partial<FieldState>, push = true): void {
   state = { ...state, ...patch };

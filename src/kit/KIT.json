@@ -1,0 +1,24 @@
+{
+  "note": "Written by .tools/kit_sync.py from showcases/workshop-kit. Do not edit; npm run kit:check verifies it.",
+  "version": "0.1.0",
+  "commit": "beec30f",
+  "workshop": "rajju",
+  "files": {
+    "LICENSE": "f4cec46403514e2601f3b917ad36bfc8cd9a6d97359ac2f9bb554d2062a251eb",
+    "boot.ts": "7f5a4b43d8cbe87de953e70b5a37f42fff41fb2597b78581ac926173a5317350",
+    "dom.ts": "9d2459febd22f2bc0e0fef9321d3a757d009fb8d48cc8c68f81d0668816e3406",
+    "drag.ts": "d41db426f4ea30a20242f519b8200db4e5892af3c3454e38c701ccda9ec02f22",
+    "index.ts": "2a2fd4de8b36503524d2bd5ebb747f69c4a3a80c5ea2a3ed8f1b48bd9d9b999d",
+    "kit-browser-check.mjs": "7851159eb9a326bfb4067e820deeb3abfb56f6d3880d1caab271da726988e170",
+    "kit-check.mjs": "1630fdc6944191773bd3315659e431d158befee0243340950985140aebcc0023",
+    "kit.css": "f575a184bc97048193fc3242f075e879ad2f56ff744b846689d8621c815fef5a",
+    "motion.ts": "c6b74dcc127ec958befe8b2c3c577a4b4086981409385436cbda89aacf265aa2",
+    "panel.ts": "faa172357cb53d1e5744ad2c6841e100223584bb3b95a0fdf9fe59687a2ab53b",
+    "settings.ts": "cce46623fe20c4940beb1f94900364045875d07ba1a599d92239947b2472ba20",
+    "shelf.json": "0c60cc583aba9823a89d02b9421e7e2688adda84d8c42303467a5e06122addb6",
+    "shelf.ts": "5a5fa89998c6c37be45726e4fe2c3c34edfe954c4aa8f72fe49db07d8ddcf455",
+    "tokens.css": "56e32ae49b3b669b2eb01f7cd39a94c644f9636f2c8c0ecc225ec37bcb5156fa",
+    "track.ts": "a4306e15368ff2ad6ece92ae413a88d264218e6b0a5ac98f5a1d8f54440cddd4",
+    "vite.ts": "d897a2a1578430ca768caceb33b4d738ee0c77ef01763e47a50804d1ed0ba0a1"
+  }
+}

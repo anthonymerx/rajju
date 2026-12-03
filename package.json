@@ -31,7 +31,7 @@
     "format": "biome check --write .",
     "typecheck": "tsc --noEmit",
     "test": "node --import tsx --test tests/*.test.ts",
-    "check": "npm run lint && npm run typecheck && npm test && npm run build",
+    "check": "npm run kit:check && npm run lint && npm run typecheck && npm test && npm run build",
     "verify:geometry": "node --import tsx scripts/geometry-cases.ts | python3 scripts/geometry-oracle.py",
     "test:browser": "node scripts/browser-review.mjs",
     "test:offline": "node scripts/offline-review.mjs",
@@ -39,7 +39,10 @@
     "test:field": "node scripts/field-review.mjs",
     "verify:cord-errors": "node --import tsx scripts/cord-error-cases.ts | python3 scripts/cord-error-oracle.py",
     "test:cord-errors": "node scripts/cord-errors-browser.mjs",
-    "test:audit": "node scripts/readiness-audit.mjs"
+    "test:audit": "node scripts/readiness-audit.mjs",
+    "kit:check": "node src/kit/kit-check.mjs",
+    "test:kit": "node src/kit/kit-browser-check.mjs field.html",
+    "test:drag": "node scripts/cord-drag.mjs"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.14.0",

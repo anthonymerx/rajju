@@ -5,6 +5,8 @@ export const FIELD_SCALE = 10;
 const X = (x: number) => 160 + x * FIELD_SCALE;
 const Y = (y: number) => 300 - y * FIELD_SCALE;
 const point = (x: number, y: number) => `${X(x)},${Y(y)}`;
+/** A model point (source units, north up) in the plan's SVG coordinates. */
+export const planPoint = (p: { x: number; y: number }) => ({ x: X(p.x), y: Y(p.y) });
 
 export function fieldDrawing(state: FieldState, prefix = "field"): string {
   const m = fieldModel(state, state.corner);

@@ -330,3 +330,10 @@
     break-inside: avoid;
   }
 }
+
+/* The cord grip's knob (workshop kit) in the workshop's own inks. */
+.field-board {
+  --kit-accent: var(--rust);
+  --kit-focus: var(--river);
+  --kit-surface: var(--chalk);
+}

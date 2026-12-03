@@ -113,7 +113,10 @@ perpendicular, but the eastern corner belongs at twelve on that same cord.
 2. At each eastern corner, choose **Where I am holding the cord** and replace
    that peg. The angle remains right, while the ground becomes a rectangle
    of area 1080. An angle check alone did not preserve the dimensions.
-3. Try holding at twelve. The grip itself moves off the prescribed cross-line.
+3. Take the grip on the plan and pull the cord round: it stays taut, the
+   proposed peg follows, and the marks at 12 and 15 catch it (arrow keys move it
+   a tenth, Shift a whole unit; the slider stays for hundredths). Hold at twelve
+   and the grip itself moves off the prescribed cross-line.
    Compare the other three procedures: enlarged 3–4–5, 5–12–13, and the paired
    8–15–17 / 12–35–37 triangles.
 4. Keep each peg's choices in a shared link, download separate proposed/placed

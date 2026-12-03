@@ -20,6 +20,8 @@ jobs:
       - run: npm run verify:field
       - run: npm run verify:cord-errors
       - run: npx playwright install --with-deps chromium firefox
+      - run: npm run test:kit
+      - run: npm run test:drag
       - run: npm run test:browser -- /tmp/rajju-browser
       - run: python3 scripts/geometry-oracle.py --rendered < /tmp/rajju-browser/browser.json
       - run: npm run test:offline
