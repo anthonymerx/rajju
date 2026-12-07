@@ -1,29 +1,29 @@
 {
-  "officina": "https://antonsoo.github.io/officina/",
+  "officina": "https://anthonymerx.github.io/officina/",
   "self": {
     "name": "rajju",
     "label": "Rajju",
     "description": "Place Āpastamba’s four corner pegs with marked cords. Separate the grip from the stake, compare four procedures, and read Sanskrit beside original pages; explore circle and diagonal rules too.",
-    "url": "https://antonsoo.github.io/rajju/"
+    "url": "https://anthonymerx.github.io/rajju/"
   },
   "related": [
     {
       "name": "haidao",
       "label": "Haidao",
       "description": "Test Liu Hui’s sea-island recipe against two sightings, read Classical Chinese, and compare independent errors with shared additive offsets.",
-      "url": "https://antonsoo.github.io/haidao/"
+      "url": "https://anthonymerx.github.io/haidao/"
     },
     {
       "name": "akzent",
       "label": "Akzent",
       "description": "Risk an accent rule on Gothic and Sanskrit, keep the comparisons that resist it, then ask which older accents the fictional consonants can actually determine. Read Verner’s German beside complete source pages.",
-      "url": "https://antonsoo.github.io/akzent/"
+      "url": "https://anthonymerx.github.io/akzent/"
     },
     {
       "name": "harmoniai",
       "label": "Harmoniai",
       "description": "Compare the pitch of one named Greek string across stated tuning models, hear Greek and modern Dorian from the same starting note, and explore Bharata’s two-vīṇā demonstration.",
-      "url": "https://antonsoo.github.io/harmoniai/"
+      "url": "https://anthonymerx.github.io/harmoniai/"
     }
   ]
 }

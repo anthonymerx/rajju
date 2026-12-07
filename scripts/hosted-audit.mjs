@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 
-const base = process.argv[2] ?? "https://antonsoo.github.io/rajju/";
+const base = process.argv[2] ?? "https://anthonymerx.github.io/rajju/";
 const destination = path.resolve(process.argv[3] ?? "/tmp/claude-1000/rajju-audit/hosted.json");
 const sha = (b) => createHash("sha256").update(b).digest("hex");
 const inventory = JSON.parse(

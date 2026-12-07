@@ -3,9 +3,9 @@
 **A circle too large. A return almost perfect.** Explore Indian cord geometry
 through a working construction, Sanskrit instructions and the printed evidence.
 
-[Live workshop](https://antonsoo.github.io/rajju/) · [PolyForm Noncommercial license](LICENSE) · [Source decisions](THIRD_PARTY.md) · [Mathematical model](docs/model.md)
+[Live workshop](https://anthonymerx.github.io/rajju/) · [PolyForm Noncommercial license](LICENSE) · [Source decisions](THIRD_PARTY.md) · [Mathematical model](docs/model.md)
 
-Also: [**Hold fifteen. Stake twelve.**](https://antonsoo.github.io/rajju/field.html)
+Also: [**Hold fifteen. Stake twelve.**](https://anthonymerx.github.io/rajju/field.html)
 Lay out Āpastamba's ground with a marked cord and keep the four pegs.
 
 A circle made by one Śulbasūtra rule is about 1.725% larger than the original
@@ -21,7 +21,7 @@ and compare all three areas against their proper references.
 With Node.js 24 or newer:
 
 ```sh
-git clone https://github.com/antonsoo/rajju.git && cd rajju
+git clone https://github.com/anthonymerx/rajju.git && cd rajju
 npm ci
 npm run dev
 ```
@@ -105,7 +105,7 @@ These were captured from the verified public workshop. The HTML example is gzip-
 
 ## Hold fifteen. Stake twelve.
 
-[Lay out the ground](https://antonsoo.github.io/rajju/field.html). Fix a 54-unit
+[Lay out the ground](https://anthonymerx.github.io/rajju/field.html). Fix a 54-unit
 cord to the ends of a 36-unit centre line. Holding at fifteen establishes a
 perpendicular, but the eastern corner belongs at twelve on that same cord.
 1. Place the four source pegs. The ground is 30 units wide at the west,
@@ -132,7 +132,7 @@ gives the complete source-length table, coordinate derivation and limits.
 ### Same error. Different miss.
 
 The field room now compares the four procedures under the same two chosen
-segment-length errors. Open the [live comparison](https://antonsoo.github.io/rajju/field.html?nearerr=10&farerr=0#cord-errors).
+segment-length errors. Open the [live comparison](https://anthonymerx.github.io/rajju/field.html?nearerr=10&farerr=0#cord-errors).
 Predict which eastern peg stays closest to the target, then compare the
 magnified displacements and individual measurements. Move the grip while
 keeping total length fixed, or make the five-unit-baseline procedure collinear
@@ -269,7 +269,7 @@ remain online resources; the bundled pages belong to the offline edition.
 
 ## Contributing and license
 
-New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`b5d60d5`](https://github.com/antonsoo/rajju/tree/b5d60d5) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
+New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`b5d60d5`](https://github.com/anthonymerx/rajju/tree/b5d60d5) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
 
 Corrections tied to an exact printed passage, or a reproducible geometric
 counterexample, are especially useful. See [CONTRIBUTING.md](CONTRIBUTING.md).
