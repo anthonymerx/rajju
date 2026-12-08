@@ -274,5 +274,5 @@ New versions are released under the [PolyForm Noncommercial License 1.0.0](LICEN
 Corrections tied to an exact printed passage, or a reproducible geometric
 counterexample, are especially useful. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Code, new diagrams and English notes: [PolyForm Noncommercial 1.0.0](LICENSE), Anthony Mercer, 2026.
+Code, new diagrams and English notes: [PolyForm Noncommercial 1.0.0](LICENSE), Anthony Mercer, 2026-2027.
 Historical pages are public domain; fonts retain their [separate notices](THIRD_PARTY.md).
