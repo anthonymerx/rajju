@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// @ts-nocheck: a Node script, not page code; workshops that type-check JavaScript skip it.
 // The workshop kit's integration check, run in a workshop after its build:
 //   node src/kit/kit-browser-check.mjs [page.html ...]     (default: index.html)
 // Serves dist/ with vite preview and checks, in Chromium, on each page: the Settings
@@ -16,8 +17,10 @@ const pkg = JSON.parse(readFileSync("package.json", "utf8"));
 const base = pkg.homepage ? new URL(pkg.homepage).pathname : "/";
 const pages = process.argv.slice(2).length ? process.argv.slice(2) : ["index.html"];
 const SHOTS = process.env.SHOTS;
-if (!existsSync("dist/index.html")) {
-  console.error("kit browser check: build first (dist/index.html is missing)");
+// The build's output directory, for a workshop whose vite outDir is not dist/.
+const DIST = process.env.KIT_DIST ?? "dist";
+if (!existsSync(`${DIST}/index.html`)) {
+  console.error(`kit browser check: build first (${DIST}/index.html is missing)`);
   process.exit(1);
 }
 
@@ -120,7 +123,9 @@ async function check(browser, url, file) {
     );
     expect((await button.count()) === 1, "one Settings button");
     expect((await button.textContent())?.trim() === "Settings", "the button is labelled Settings");
-    expect((await page.locator(".kit-shelf-mark").count()) === 1, "the Officina mark is on the page");
+    // Pages that carry the shelf strip carry the Officina mark too (officina itself has neither).
+    if ((await page.locator(".kit-more").count()) > 0)
+      expect((await page.locator(".kit-shelf-mark").count()) === 1, "the Officina mark is on the page");
     await axe(page, "whole page, light");
     await shot("1440-light");
 
